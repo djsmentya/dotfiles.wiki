@@ -4,7 +4,14 @@ Configs used on common development server for rails applications
 
 ## Install
 
-Clone 
+Clone to you  $HOME directory.
+
+    git clone https://github.com/djsmentya/dotfiles.git dotfiles
+
+Install dotfiles
+
+    env RCRC=$HOME/dotfiles/rcrc rcup
+
 
 ## tmux
 
