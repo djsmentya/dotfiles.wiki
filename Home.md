@@ -1,4 +1,4 @@
-# Dotfiles
+# logicalgroove dotfiles
 
 Configs used on common development server for rails applications
 
