@@ -21,5 +21,5 @@ Install dotfiles
 
 |alias |comand      |
 |------|------------|
-|g     | git        |
-|gs    | git status |
+|`g`     | `git`        |
+|`gs`    | `git status` |
