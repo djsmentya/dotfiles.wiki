@@ -19,7 +19,7 @@ Install dotfiles
 
 ### git:Aliases
 
-|alias |comand      |
-|------|------------|
-|`g`     | `git`        |
-|`gs`    | `git status` |
+|alias |comand                           |
+|:-------|:------------------------------|
+|_g_     | alias for `git` command       |
+|_gs_    | `git status`                  |
