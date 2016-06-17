@@ -2,7 +2,9 @@
 
 Configs used on common development server for rails applications
 
-## Installation 
+## Install
+
+Clone 
 
 ## tmux
 
